@@ -27,7 +27,16 @@ Here's a script to take my www directory and push it up to Firebase:
     npm run ionic:build --prod
     firebase deploy
 
-Make the file executable the same way you did for the debug.sh script.
+Make the file executable the same way you did for the debug.sh script. For that to work and for it to know to push up www I created a firebase.json configuration file that looks like:
+
+    {
+      "database": {
+        "rules": "database.rules.json"
+      },
+      "hosting": {
+        "public": "www"
+      }
+    }
 
 ###Backing Up Your Data###
 
