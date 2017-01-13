@@ -5,7 +5,7 @@ It’s been a few weeks now since I jumped into the Ionic2 and Firebase pool. Fo
 Testing during development is critically important. While module and code-specific tests are important, I also just wanted a simple way to start up Ionic and always view my project in Chrome (I normally use Safari as my desktop browser). This shell script made it easy:
 
     #!/bin/sh
-    ionic serve —  browser “Google Chrome”
+    ionic serve --browser “Google Chrome”
 
 To use it, change its permissions to execute (chmod +x debug.sh) and then run it through ./debug.sh.
 
